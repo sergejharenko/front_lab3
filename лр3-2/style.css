@@ -1,0 +1,185 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    padding-top: 60px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.sticky-menu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: #333;
+    padding: 15px 20px;
+    z-index: 1000;
+    display: flex;
+    gap: 25px;
+}
+
+.sticky-menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.sticky-menu a:hover {
+    color: #4caf50;
+}
+
+.formula {
+    font-size: 1.8em;
+    font-weight: normal;
+}
+
+.price-table {
+    width: 100%;
+    max-width: 700px;
+    border-collapse: collapse;
+    margin: 25px 0;
+    border: 2px solid #000;
+}
+
+.price-table th,
+.price-table td {
+    padding: 15px 20px;
+    text-align: center;
+    font-size: 1.1em;
+    border: 1px solid #000;
+}
+
+.price-table th {
+    background: #7fffd4;
+    font-weight: bold;
+    text-align: left;
+    font-size: 1.3em;
+}
+
+.price-table td {
+    background: #7fffd4;
+    text-align: left;
+}
+
+.price-table s {
+    color: #333;
+}
+
+.price-table strong {
+    color: black;
+    font-size: 1.15em;
+}
+
+.device-section {
+    margin: 30px 0;
+    padding: 20px;
+    background: #f0f0f0;
+    border-radius: 8px;
+}
+
+.device-indicator {
+    font-size: 2.5em;
+    font-weight: bold;
+    text-align: center;
+}
+
+.desktop, .tablet, .mobile {
+    display: none;
+}
+
+@media (min-width: 1025px) {
+    .desktop { display: inline; color: blue; }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+    .tablet { display: inline; color: green; }
+}
+
+@media (max-width: 768px) {
+    .mobile { display: inline; color: red; }
+}
+
+.blue-circle {
+    width: 60px;
+    height: 60px;
+    background: blue;
+    border-radius: 50%;
+    position: absolute;
+    pointer-events: none;
+    z-index: 9999;
+    box-shadow: 0 0 15px rgba(0, 0, 255, 0.6);
+    transition: transform 0.05s ease;
+}
+
+.layout-demo {
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+.layout-header {
+    background: #f8f8f8;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 2px solid #ddd;
+}
+
+.layout-header nav {
+    margin-top: 15px;
+}
+
+.layout-header a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #333;
+}
+
+.characteristics {
+    background: #e0e0e0;
+    padding: 20px 20px;
+    text-align: center;
+    font-size: 1.3em;
+    margin: 0;
+    display: flex;
+    align-items: flex-start;
+    min-height: 100px;
+    justify-content: center;
+}
+
+.columns {
+    display: flex;
+    gap: 15px;
+    padding: 20px;
+    background: #f9f9f9;
+    margin: 0;
+}
+
+.col {
+    flex: 1;
+    background: #e0e0e0;
+    padding: 20px 20px;
+    text-align: center;
+    border-radius: 6px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    min-height: 180px;
+}
+
+.layout-footer {
+    background: #ddd;
+    padding: 20px;
+    text-align: center;
+    font-weight: bold;
+}

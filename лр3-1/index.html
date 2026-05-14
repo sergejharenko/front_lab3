@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторная 3-1</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            line-height: 1.6;
+        }
+        h1, h2 { color: #333; }
+        section {
+            margin-bottom: 40px;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+        }
+        .protected {
+            user-select: none;
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            pointer-events: none;
+        }
+        table {
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+        th, td {
+            border: 1px solid #333;
+            padding: 8px 12px;
+            text-align: center;
+        }
+        #clicker {
+            text-align: center;
+            font-size: 2em;
+        }
+        button {
+            padding: 12px 20px;
+            font-size: 1.1em;
+            margin: 5px;
+            cursor: pointer;
+        }
+        .calculator {
+            max-width: 320px;
+            margin: 20px auto;
+            padding: 15px;
+            background: #222;
+            border-radius: 12px;
+        }
+        #display {
+            width: 100%;
+            height: 60px;
+            font-size: 2em;
+            text-align: right;
+            margin-bottom: 10px;
+            padding: 10px;
+            box-sizing: border-box;
+        }
+        .keys {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 8px;
+        }
+        .keys button {
+            height: 60px;
+            font-size: 1.4em;
+        }
+        .operator { background: #ff9500; color: white; }
+        .equals { background: #4caf50; color: white; }
+    </style>
+</head>
+<body>
+
+    <h1>Лабораторная работа 3-1</h1>
+
+    <section id="protected-content" class="protected">
+        <h1>Добро пожаловать!</h1>
+        <p><em>Приветствуем</em> <u>вас</u> <strong>в нашем</strong> <a href="https://example.com" target="_blank"><strong>магазине</strong></a>!</p>
+        
+        Теорема Пифагора: <span style="font-size: 1.6em; font-weight: normal;">c² = a² + b²</span>
+
+        <table>
+            <tr><th colspan="2">Информация</th></tr>
+            <tr>
+                <td>Старая цена:</td>
+                <td><strong><s>1000</s> ₽</strong></td>
+            </tr>
+            <tr>
+                <td>Новая цена:</td>
+                <td><strong style="color: black;">500 ₽</strong></td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>3–4. Кликер + CPS (клики в секунду)</h2>
+        <div id="clicker">
+            <p>Кликов: <strong id="counter">0</strong></p>
+            <p>CPS: <strong id="cps">0.00</strong></p>
+            <button id="click-btn" style="font-size: 2em; padding: 20px 40px;">КЛИК!</button>
+            <br><br>
+            <button onclick="resetClicker()">Сбросить счётчик</button>
+        </div>
+    </section>
+
+    <section>
+        <h2>5–6. Калькулятор</h2>
+        <div class="calculator">
+            <input type="text" id="display" readonly>
+            <div class="keys">
+                <button onclick="appendToDisplay('(')">(</button>
+                <button onclick="appendToDisplay(')')">)</button>
+                <button onclick="clearDisplay()">C</button>
+                <button class="operator" onclick="appendToDisplay('/')">÷</button>
+                
+                <button onclick="appendToDisplay('7')">7</button>
+                <button onclick="appendToDisplay('8')">8</button>
+                <button onclick="appendToDisplay('9')">9</button>
+                <button class="operator" onclick="appendToDisplay('*')">×</button>
+                
+                <button onclick="appendToDisplay('4')">4</button>
+                <button onclick="appendToDisplay('5')">5</button>
+                <button onclick="appendToDisplay('6')">6</button>
+                <button class="operator" onclick="appendToDisplay('-')">−</button>
+                
+                <button onclick="appendToDisplay('1')">1</button>
+                <button onclick="appendToDisplay('2')">2</button>
+                <button onclick="appendToDisplay('3')">3</button>
+                <button class="operator" onclick="appendToDisplay('+')">+</button>
+                
+                <button onclick="appendToDisplay('0')">0</button>
+                <button onclick="appendToDisplay('.')">.</button>
+                <button class="equals" onclick="calculate()">=</button>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

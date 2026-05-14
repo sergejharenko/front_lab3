@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторная 3-2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="sticky-menu">
+        <a href="#">Главная</a>
+        <a href="#">Каталог</a>
+        <a href="#">Контакты</a>
+        <a href="#">О нас</a>
+    </nav>
+
+    <div class="container">
+
+        <section>
+            <h1>Добро пожаловать!</h1>
+        
+            <p class="welcome-text" id="colorful-text">
+                Приветствуем вас в нашем магазине!
+            </p>
+
+            Теорема Пифагора: <span class="formula">c² = a² + b²</span>
+
+            <table class="price-table">
+                <tr>
+                    <th colspan="2">Информация</th>
+                </tr>
+                <tr>
+                    <td>Старая цена: <s>1000</s> ₽</td>
+                    <td>Новая цена: <strong>500 ₽</strong></td>
+                </tr>
+            </table>
+        </section>
+
+        <section class="device-section">
+            <h2>Задание 2 — Определение устройства</h2>
+            <div class="device-indicator">
+                <span class="desktop">Desktop</span>
+                <span class="tablet">Tablet</span>
+                <span class="mobile">Mobile</span>
+            </div>
+        </section>
+
+        <section>
+            <h2>Задание 4 + 5 — Синий круг за курсором</h2>
+            <div id="moving-circle" class="blue-circle"></div>
+        </section>
+
+        <section>
+            <h2>Задание 6 — Вёрстка страницы</h2>
+            <div class="layout-demo">
+                <header class="layout-header">
+                    <h1>Логотип</h1>
+                    <nav>
+                        <a href="#">Домой</a>
+                        <a href="#">Товары</a>
+                        <a href="#">Услуги</a>
+                        <a href="#">О нас</a>
+                        <a href="#">Контакты</a>
+                    </nav>
+                </header>
+
+                <div class="characteristics">Характеристика</div>
+
+                <div class="columns">
+                    <div class="col">Колонка 1</div>
+                    <div class="col">Колонка 2</div>
+                    <div class="col">Колонка 3</div>
+                </div>
+
+                <footer class="layout-footer">
+                    © MEPHI 2023
+                </footer>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
